@@ -26,4 +26,4 @@ Regular Firefox and Firefox ESR ignore this setting.
 
 ## Tell me how it went
 
-Please report what works and what does not on the [Issues](https://github.com/molitar/update-scanner-reborn/issues) page. It helps to include your Firefox version and the operating system.
+Please report a **bug** as an [issue](https://github.com/molitar/update-scanner-reborn/issues/new/choose), and share anything else (how it feels to use, questions, ideas for changes) in the [Discussions](https://github.com/molitar/update-scanner-reborn/discussions). It helps to include your Firefox version and the operating system.

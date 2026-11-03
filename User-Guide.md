@@ -94,4 +94,4 @@ Only what is showing counts. Dynamic and Popup scans mark parts of the page that
 - **A page shows too many or too few changes:** raise or lower the Change Threshold, tick *Ignore changes to numbers*, or set the scan mode by hand.
 - **Pictures are missing in the saved page:** try the **Popup** scan mode for that page.
 - **A scan asks you to verify you are human:** tick the box in the window that comes to the front; the scan waits for up to 90 seconds.
-- **Something else:** open the toolbar popup's **Menu** and choose **Help**, which opens the [Issues page](https://github.com/molitar/update-scanner-reborn/issues). Please say which Firefox version you use and what you did.
+- **Something else:** a **bug** goes on the [Issues page](https://github.com/molitar/update-scanner-reborn/issues/new/choose); a **question**, or a **request or idea** for a new feature, goes in the [Discussions](https://github.com/molitar/update-scanner-reborn/discussions). Please say which Firefox version you use and what you did. The toolbar popup's **Menu** > **Help** opens the Issues page.
