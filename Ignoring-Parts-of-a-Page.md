@@ -17,9 +17,9 @@ The list is **per link**, not per folder or global: only specific sites need it.
 5. Press **Add & Next** (or **Enter**). The part is added to the list and greyed out on the page, and you can click the next part.
 6. When you are done press **Finish**. A part that is still outlined is added first. **Escape** leaves without adding that last one. You return to the view you came from, now without the ignored parts.
 
-Parts already ignored are greyed out. Click one and the button says **Stop ignoring**.
+Parts you have already added are drawn greyed out. Click one and the window says it already has a saved rule; to take it off press **Undo**, or use **Remove** in Page Settings under **Selected parts**. (In the live-page picker the button reads **Stop ignoring**.)
 
-## Basic example: the Kureha One forum
+## Basic example: a forum home page
 
 A forum home page has a rotating **News** line near the top and an **Info Center** at the bottom. Both change on every scan. This is how to ignore them.
 
@@ -53,7 +53,7 @@ Back in **View Changes** the page now reads **nothing counted** and nothing is h
 
 ![Step 6: View Changes says nothing counted after the News box and the Forum Stats area are ignored](images/ignore-parts-6-nothing-counted.webp)
 
-You can add as many ignored sections as you wish. Each one is listed under **Ignored parts of this page** in Page Settings, where it can be removed again.
+You can add as many ignored sections as you wish. Each one is listed under **Selected parts** in Page Settings, where it can be removed again.
 
 ## After ignoring: set the threshold
 
@@ -70,44 +70,46 @@ Ignoring removes the parts that are never interesting. What is left is the part 
 3. Set the threshold just **above what is normal** for the page, so ordinary small edits stay quiet and a real change still alerts you. **Page Settings** offers a one-click **Ignore normal changes** that picks that value.
 4. If you are alerted for things you do not care about, raise the threshold a step or ignore one more part. If you miss real changes, lower it.
 
-On a page like the Kureha forum, ignoring the News line and the Info Center and keeping a low threshold gives you an alert only for what matters: new or edited threads.
+On a page like this forum, ignoring the News line and the Info Center and keeping a low threshold gives you an alert only for what matters: new or edited threads.
 
-## What happens to an ignored part
+## What happens to an ignored or excluded part
 
-It is removed from **both** saved pages before anything is compared. So nothing inside it can create a change, a highlight, a count or a Next / Previous stop. That holds in the scan itself and in the Changes view, for every scan mode, and together with the other options (numbers, dates and times, block counting).
+It is left out of **both** saved pages before anything is compared. So nothing inside it can create a change, a highlight, a count or a Next / Previous stop. That holds in the scan itself and in the Changes view, for every scan mode, and together with the other options (numbers, dates and times, block counting).
+
+The difference is what you see: an **ignored** part stays visible in the views, but nothing in it is ever compared. An **excluded** part is also removed from the views (**View Old Page**, **View New Page**, **View Changes**), and can be copied as a uBlock Origin filter.
 
 ## Pop-ups, chat widgets and banners
 
 A page saved while it showed a subscribe box, a donation banner, a chat widget or a cookie notice shows it again in the page views, and it cannot be closed there: the page's own scripts are switched off in Update Scanner's views.
 
 - **Hide pop-ups** (on the row with Previous / Next) hides everything that floats over the saved page. Press it again (**Show pop-ups**) to bring them back. It only affects the view you are in; nothing is saved.
-- To get rid of one for good, pick it with **Select parts...** and press **Add & Next**. An ignored part is hidden in **View Old Page**, **View New Page** and **View Changes**, as well as left out of every comparison. Only the picker shows it (greyed out), so you can put it back.
+- To get rid of one for good, pick it with **Select parts...**, choose **Exclude** and press **Add & Next**. An excluded part is hidden in **View Old Page**, **View New Page** and **View Changes**, as well as left out of every comparison. Only the picker shows it (greyed out), so you can put it back.
 
 ## Advanced example: hiding menu items and banners
 
 (The basic example above shows the picker step by step. This one goes further.)
 
-Select parts is not only for things that change. You can also use it to take banners and menu entries you do not care about out of a scan, and to browse the page in the **View Changes** view without them. This example uses a site with two big banners and a menu of which I only want to keep **Explore**. (The banners are blurred here.)
+Select parts is not only for things that change. You can also use it to take banners and menu entries you do not care about out of a scan, and to browse the page in the **View Changes** view without them. This example uses a site (called **Site Example 1** here) with two big banners and a menu of which I only want to keep **Explore**. For this we choose **Exclude**, because an excluded part disappears from the view completely.
 
 **1. Decide what to hide.**
-The page has two banners and a menu. With Update Scanner Reborn I can hide them from the scans and still browse the page in the change view. First I hide **Dare to Flirt**.
+The page has two banners and a menu. With Update Scanner Reborn I can hide them from the scans and still browse the page in the change view. First I hide **Menu Item 1**.
 
-![Step 1: two banners and a menu; the first menu item to hide is Dare to Flirt](images/ignore-adv-1-two-banners.png)
+![Step 1: two banners and a menu; the first menu item to hide is Menu Item 1](images/ignore-adv-1-two-banners.png)
 
-**2. Click it, then press Up.**
+**2. Press Select parts, choose Exclude and click the entry.**
 Pressing **Select parts...** and clicking the menu entry selects its title (the cyan dashed outline).
 
-![Step 2: the title is selected](images/ignore-adv-2-dare-to-flirt.png)
+![Step 2: the title is selected](images/ignore-adv-2-menu-item-selected.png)
 
 **3. Up selects the whole menu, which is too much.**
-Three more presses of **Up** would select the entire menu and let me ignore all of it. But I want to keep **Explore**, so I need to stop one level short.
+Two more presses of **Up** select the entire menu and would let me hide all of it. But I want to keep **Explore**, so I need to stop one level short.
 
 ![Step 3: Up selected the whole menu, including Explore](images/ignore-adv-3-up-selects-menu.png)
 
 **4. Down once, and it is exactly that menu entry.**
 I press **Down** one time, so only the entry (its list item) is outlined, then **Finish**.
 
-![Step 4: one step down, only the Dare to Flirt entry is outlined](images/ignore-adv-4-down-one.png)
+![Step 4: one step down, only the Menu Item 1 entry is outlined](images/ignore-adv-4-down-one.png)
 
 **5. It is gone from the page.**
 The entry is now hidden from the view completely, and nothing in it can count as a change.
@@ -115,14 +117,14 @@ The entry is now hidden from the view completely, and nothing in it can count as
 ![Step 5: the entry is hidden from the menu](images/ignore-adv-5-hidden.png)
 
 **6. Changed your mind? Open Select parts again.**
-Pressing **Select parts...** again shows what was ignored as a pale ghost (the arrow points at it).
+Pressing **Select parts...** again shows what was excluded as a pale ghost.
 
-![Step 6: the ignored entry shows as a ghost](images/ignore-adv-6-ghost.png)
+![Step 6: the excluded entry shows as a ghost](images/ignore-adv-6-ghost.png)
 
-**7. Click the ghost: the button says Stop ignoring.**
-Click it and press **Stop ignoring**, and the entry is back.
+**7. Click the ghost: it says it already has a rule.**
+Clicking it (and pressing **Up** to select the whole entry) shows that it already has a saved rule, and the button says **Already added**. To put the entry back, press **Undo**, or open Page Settings and press **Remove** under **Selected parts**.
 
-![Step 7: Stop ignoring brings the entry back](images/ignore-adv-7-stop-ignoring.png)
+![Step 7: a saved part says it already has a rule](images/ignore-adv-7-stop-ignoring.png)
 
 **8. Now hide every menu entry except Explore, one after the other.**
 I click the first entry, press **Up** until it is outlined (the entry, not the whole menu), and press **Add & Next**. Then I click the next entry and repeat, until all the ones I want gone have been added.
@@ -144,19 +146,19 @@ Everything I did not want is hidden and only **Explore** is left. The same list 
 The two banners can be hidden the same way, and with a single entry instead of one each.
 
 **11. Click a banner.**
-Click the first banner. The outline (the dashes the arrow points at) is just that one picture.
+Click the first banner. The outline (the cyan dashes) is just that one banner.
 
 ![Step 11: the first banner is outlined](images/ignore-adv-11-banner-selected.png)
 
 **12. Press Up until both are inside the outline.**
-I pressed **Up** twice. The dashed outline now surrounds both banners together, so one **Add & Next** (or **Finish**) hides them both.
+I pressed **Up** once. The dashed outline now surrounds both banners together, so one **Add & Next** (or **Finish**) hides them both.
 
 ![Step 12: the outline covers both banners](images/ignore-adv-12-both-banners.png)
 
 **13. A clean page.**
 The banners are gone, and the page can be read without them. You can scroll down it, or use the **Previous** and **Next** change buttons, with no adverts in the way.
 
-> **Good to know:** ignoring parts only cleans up the saved copy of the page so that changes are easier to see. It does not change the real site and it does not make the saved view work like the live site. Links still work, but script-driven things such as the **Explore** menu and the search button do not, because the view shows a saved page with its scripts switched off. Use the live site for those.
+> **Good to know:** excluding parts only cleans up the saved copy of the page so that changes are easier to see. It does not change the real site and it does not make the saved view work like the live site. Links still work, but script-driven things such as the **Explore** menu and the search button do not, because the view shows a saved copy without the page's scripts.
 
 ![Step 13: the page without the banners](images/ignore-adv-13-clean.png)
 
@@ -198,9 +200,9 @@ The text looks like this:
 ! ==== Update Scanner Reborn: start ====
 ! Created by Update Scanner Reborn, exported 2026-11-06
 
-! ryuugames.com (Ryuugames) - excluded parts saved 2026-11-06
-ryuugames.com##ul.nav > li:nth-child(1)
-ryuugames.com##div.td-a-rec
+! site-example-1.com (Site Example 1) - excluded parts saved 2026-11-06
+site-example-1.com##ul.nav-links > li:nth-child(2)
+site-example-1.com##div.banners
 ! ==== Update Scanner Reborn: end ====
 ```
 
