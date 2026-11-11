@@ -2,7 +2,7 @@
 
 Every release of Update Scanner Reborn so far, newest first, and where ideas for the next one go.
 
-**Future plans:** none right now. Everything planned for this stage is done, and the next step is **your feedback**. If something would make Update Scanner Reborn work better for you, tell us in [Discussions](https://github.com/molitar/update-scanner-reborn/discussions) (or open an [issue](https://github.com/molitar/update-scanner-reborn/issues/new/choose) for a bug). Requests that can be done will be added to this page as planned items, and moved into the release history when they ship. The newest request to ship was **Delete all pages**.
+**Future plans:** one: a **Chrome version** (see [What is next](#what-is-next)). Everything else planned for this stage is done, and the next step is **your feedback**. If something would make Update Scanner Reborn work better for you, tell us in [Discussions](https://github.com/molitar/update-scanner-reborn/discussions) (or open an [issue](https://github.com/molitar/update-scanner-reborn/issues/new/choose) for a bug). Requests that can be done will be added to this page as planned items, and moved into the release history when they ship. The newest request to ship was **Delete all pages**.
 
 The full, detailed list for each release is in the [changelog](https://github.com/molitar/update-scanner-reborn/blob/main/CHANGELOG.md). For a guided tour of the newest release, see [[Whats New in 5.3.0]].
 
@@ -53,7 +53,7 @@ The full, detailed list for each release is in the [changelog](https://github.co
 
 ## What is next
 
-**Nothing is scheduled.** The plan is to listen.
+**One thing is planned: a Chrome version.** Beyond that, nothing is scheduled and the plan is to listen.
 
 | How | What to send |
 | --- | --- |
@@ -64,4 +64,6 @@ Ideas that are planned will be listed here under **Planned**. Once they ship the
 
 ### Planned
 
-*(Nothing yet.)*
+| Plan | Notes |
+| --- | --- |
+| **Port to Chrome** | Bring Update Scanner Reborn to Google Chrome, so the same page monitoring, scan modes and settings work there. There is no release date yet. Progress will be posted here and in [Discussions](https://github.com/molitar/update-scanner-reborn/discussions). |
